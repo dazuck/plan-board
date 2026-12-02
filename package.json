@@ -1,0 +1,7 @@
+{
+  "name": "plan-board",
+  "private": true,
+  "description": "Checks for the Plan Board page and its demo",
+  "scripts": { "check": "node scripts/check-demo.js" },
+  "devDependencies": { "playwright": "1.57.0" }
+}

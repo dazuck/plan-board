@@ -4,13 +4,16 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 checks() {
-  # Replace this body with the project's real checks: tests, typecheck, build,
-  # and for anything with a UI a browser check that saves screenshots under
-  # docs/catchup/media/.
-  echo "scripts/verify: no checks defined yet. Define them before calling anything done." >&2
-  return 1
+  scripts/privacy-check
+  python3 -I -m py_compile feeders/calendar-mirror.py
+  zsh -n feeders/events-import.sh
+  zsh -n feeders/calendar-sync.sh
+  plutil -lint feeders/launchd/*.example >/dev/null
+  claude plugin validate . >/dev/null
+  python3 -I demo/build.py >/dev/null
+  [ -d node_modules/playwright ] || npm install --silent
+  node scripts/check-demo.js
 }
-
 checks
 
 # Record the pass for the kit's stop gate. CI machines (CI=true) don't have the

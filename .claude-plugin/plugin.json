@@ -1,0 +1,7 @@
+{
+  "name": "plan-board",
+  "version": "0.1.0",
+  "description": "Build your own month-by-month planning board as a claude.ai artifact: trips sized by length, shaded by certainty, fed by your events and calendar.",
+  "author": { "name": "Danny Zuckerman" },
+  "license": "MIT"
+}

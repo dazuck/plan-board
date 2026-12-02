@@ -1,0 +1,8 @@
+{
+  "name": "plan-board",
+  "owner": { "name": "Danny Zuckerman" },
+  "metadata": { "description": "Plan Board: a planning page you build for yourself with Claude", "version": "0.1.0" },
+  "plugins": [
+    { "name": "plan-board", "description": "Build your own month-by-month planning board as a claude.ai artifact.", "version": "0.1.0", "source": "./" }
+  ]
+}
