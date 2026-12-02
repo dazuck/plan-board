@@ -1,3 +1,5 @@
+> **Moved.** Plan Board now lives in [github.com/dazuck/skills](https://github.com/dazuck/skills/tree/main/skills/plan-board), one folder per skill. This repo is archived and keeps its history.
+
 # Plan Board
 
 A month-by-month planning page you build for yourself with Claude. One row per month, with columns for local outings, trips away and classes. A card's size is how long the thing is, its shade is how sure you are, and each month counts its escapes. A Month view puts plans on days, and an Events view collects suggestions from an events newsletter or your calendar for you to add or pass on.
