@@ -11,7 +11,7 @@ Let anyone build their own Plan Board with Claude: a month-by-month planning pag
 - The page runs on sample data with no page errors; cards render; a drag moves a card; the Month and Events views work (`scripts/check-demo.js`).
 - No personal terms in any text file (`scripts/privacy-check`).
 - The feeders parse (`py_compile`, `zsh -n`, `plutil -lint`) and the plugin manifest validates (`claude plugin validate`).
-- Not checked by verify: that Claude, given the skill, actually publishes and seeds a working board. Check by hand before announcing it.
+- Not checked by verify: that Claude, following the skill, publishes and seeds a working board. Checked by hand 2026-12-02 from Claude Code: published `index.html` as a new artifact, declared `{"db": {}}`, wrote the sample data (39 documents) and the board rendered and saved on claude.ai. Re-check after any change to the page's database code.
 
 ## Non-goals
 

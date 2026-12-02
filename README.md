@@ -4,7 +4,7 @@ A month-by-month planning page you build for yourself with Claude. One row per m
 
 ![The Outlook view: months as rows, trips sized by length and shaded by certainty](docs/media/plan-board-outlook.webp)
 
-https://github.com/dazuck/plan-board/raw/main/docs/media/plan-board-reel.mp4
+[Watch it in use (25 seconds)](docs/media/plan-board-reel.mp4): moving a trip to another month, dating an outing, adding a pick from the events digest.
 
 It isn't an app to sign up for. It's a page Claude publishes as your own [claude.ai artifact](https://claude.ai), with its own small database, seeded from your notes. The screenshots use sample data.
 
@@ -29,8 +29,8 @@ Then: "Make me a plan board from these notes: …"
 - `feeders/`: optional scheduled jobs that turn an events digest into suggestions and mirror a Google Calendar. Mac examples; see its README.
 - `demo/`: sample data and a build script that makes the stand-alone demo.
 
-## Why
+## Make it yours
 
-I built the first one in an evening because calendars and bullet lists weren't helping me think about the next few months. It's shaped around how I plan (a thing a month to look forward to, trips sized by length), so yours will want changes. Ask Claude to make them.
+The first board was built in one evening for one family's way of planning: a thing a month to look forward to, trips sized by how long they are. Yours will want changes. Ask Claude to make them in your copy of the page.
 
 MIT licensed.

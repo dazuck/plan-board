@@ -12,7 +12,7 @@ cards = dict([
  c("circus","Circus","2026-12","local","idea",when="Dec",who="Family",order=1),
  c("escape","Two-night escape","2026-12","weekend","likely","2026-12-27","2026-12-29",who="The two of us",nxt="Pick a place; line up a sitter",order=2),
  c("formal","Holiday formal","2026-12","local","booked","2026-12-12",who="The two of us",nxt="Book a babysitter",order=1),
- c("g-talk","Evening talk","2026-12","local","locked","2026-12-04",when="5:30 pm",source="Google Calendar",order=0),
+ c("g-talk","Evening talk","2026-12","local","locked","2026-12-04",when="6 pm",source="Google Calendar",order=0),
  c("g-date","Date night","2026-12","local","locked","2026-12-17",when="7:30 pm",source="Google Calendar",order=0),
  c("g-hp2","Friends' holiday party","2026-12","local","locked","2026-12-19",when="2 pm",source="Google Calendar",order=0),
  c("g-hol","Holidays with family","2026-12","long","locked","2026-12-23","2026-12-27",source="Google Calendar",order=0),

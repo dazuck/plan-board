@@ -1,3 +1,8 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plan Board</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -173,6 +178,8 @@ button.linkish{border:0;background:none;padding:0;color:inherit;text-align:left}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
 @media (max-width:600px){h1{font-size:22px}}
 </style>
+</head>
+<body>
 <div id="main"><header class="top"><div><h1>Plan Board</h1><div class="sub">Loading your plans…</div></div></header><div class="notice">Your months, trips and classes appear here once your saved plans load.</div></div>
 <div id="drawerhost"></div>
 <script>
@@ -399,7 +406,7 @@ function monthHTML(m){
     const iso=`${m}-${pad(d)}`;
     const items=vis.filter(c=>c.date&&iso>=c.date&&iso<=(c.endDate||c.date)).sort((a,b)=>(b.size==="long")-(a.size==="long")||(a.status==="suggested")-(b.status==="suggested"));
     const prot=isProt(iso);
-    h+=`<div class="day${prot?" prot":""}${iso===today?" today":""}" data-drop="day" data-date="${iso}"><div class="dn"><b>${d}</b>${prot&&(iso===PROTECTED[0].from||d===1)?`<span class="pl">protected</span>`:""}<button class="addhere" data-act="addday" data-date="${iso}" aria-label="Add on ${MN[mo-1]} ${d}">+</button></div>${items.map(c=>miniHTML(c,iso)).join("")}${calDayHTML(iso)}</div>`;
+    h+=`<div class="day${prot?" prot":""}${iso===today?" today":""}" data-drop="day" data-date="${iso}"><div class="dn"><b>${d}</b>${prot&&(d===1||PROTECTED.some(p=>p.from===iso))?`<span class="pl">protected</span>`:""}<button class="addhere" data-act="addday" data-date="${iso}" aria-label="Add on ${MN[mo-1]} ${d}">+</button></div>${items.map(c=>miniHTML(c,iso)).join("")}${calDayHTML(iso)}</div>`;
   }
   const tail=(7-((lead+dim)%7))%7; for(let i=0;i<tail;i++) h+=`<div class="day blank"></div>`;
   h+=`</div></div><aside class="tray">`;
@@ -604,3 +611,5 @@ if(window.claude&&window.claude.use){
 } else { dbState="none"; renderMain(); }
 })();
 </script>
+</body>
+</html>
