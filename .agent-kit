@@ -1,0 +1,6 @@
+{
+  "kit": 1,
+  "created": "2026-12-02",
+  "verify": "scripts/verify",
+  "gate_ignore": ["STATE.md", "DECISIONS.md", "LEARNINGS.md", "SPEC.md", "AGENTS.md", "CLAUDE.md", "docs/catchup/**"]
+}

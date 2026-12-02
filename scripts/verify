@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Definition of done for this project. Exit 0 only when it actually works.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+checks() {
+  # Replace this body with the project's real checks: tests, typecheck, build,
+  # and for anything with a UI a browser check that saves screenshots under
+  # docs/catchup/media/.
+  echo "scripts/verify: no checks defined yet. Define them before calling anything done." >&2
+  return 1
+}
+
+checks
+
+# Record the pass for the kit's stop gate. CI machines (CI=true) don't have the
+# kit; there the checks above are the whole job. Anywhere else a missing
+# kit-stamp is an error, because the gate can't see the pass without it.
+KIT_STAMP="${KIT_STAMP:-$HOME/Code/active/agent-kit/bin/kit-stamp}"
+if [ -x "$KIT_STAMP" ]; then
+  "$KIT_STAMP"
+elif [ "${CI:-}" = "true" ]; then
+  echo "verify: CI run; checks passed, no kit stamp recorded."
+else
+  echo "verify: checks passed but $KIT_STAMP is missing or not readable here, so no stamp was recorded. If a sandbox hides it, re-run scripts/verify with access to that path." >&2
+  exit 1
+fi
+echo "verify: OK"
