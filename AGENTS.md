@@ -2,9 +2,9 @@
 
 A month-by-month planning board you build for yourself as a Claude artifact: trips sized by length, shaded by certainty, fed by your events and calendar.
 
-**Tier:** 0 (gates per `/Users/dazuck/Code/AGENTS.md`). Kit project, created 2026-12-02.
+**Tier:** 0 (gates per the owner's `~/Code/AGENTS.md`, not in this repo). Kit project, created 2026-12-02.
 
-This project follows the kit's standing protocol, `/Users/dazuck/Code/active/agent-kit/protocol/PROTOCOL.md`. In Claude Code and Antigravity the kit's session-start hook puts it in your context; if it isn't there (Codex, or hooks off), read that file before doing anything else.
+This project follows the owner's agent-kit protocol, `~/Code/active/agent-kit/protocol/PROTOCOL.md` (not in this repo). In Claude Code and Antigravity the kit's session-start hook puts it in your context; if it isn't there (Codex, or hooks off), read that file before doing anything else.
 
 You are the owner and long-term maintainer of this project, and its design is up to you.
 
